@@ -54,7 +54,8 @@ author_profile: true
       <li>
         <strong>PUBA 739: Governing Across Boundaries: Intergovernmental and Cross-Sector Collaboration</strong>
         <p class="course-meta">Fall 2026 | In-person</p>
-        <a href="/files/puba_739_course_resources_fa26.pdf">Course Resources</a>
+        <a href="/files/puba_739_course_resources_fa26.pdf">Course Resources</a> |
+        <a href="/files/puba_739_evals.pdf">Teaching Evaluation</a>
       </li>
       <li>
         <strong>PUBA 751: Local Government Management</strong>
